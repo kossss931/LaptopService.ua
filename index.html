@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ремонт ноутбуків та ПК Одеса | Чистка, термопаста, Windows, апгрейд</title>
+  <meta name="description" content="Професійна чистка ноутбуків і комп’ютерів, заміна термопасти, переустановка Windows, збірка та апгрейд ПК в Одесі. Прийом вдома та Новою Поштою. Гарантія.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://remontconsoley.od.ua/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://remontconsoley.od.ua/">
+  <meta property="og:title" content="Ремонт ноутбуків та ПК Одеса | Чистка, термопаста, Windows">
+  <meta property="og:description" content="Чистка ноутбуків, заміна термопасти, переустановка Windows, збірка та апгрейд комп’ютерів в Одесі. Прийом вдома та поштою.">
+  <meta property="og:image" content="https://remontconsoley.od.ua/images/ремонт_консолей_в_Odessa.webp">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:site_name" content="Ремонт ноутбуків та ПК Одеса">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ремонт ноутбуків та ПК Одеса">
+  <meta name="twitter:description" content="Чистка, термопаста, Windows, збірка та апгрейд. Прийом вдома та Новою Поштою.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Ремонт ноутбуків та ПК Одеса — Костянтин",
+    "image": "https://remontconsoley.od.ua/images/ремонт_консолей_в_Odessa.webp",
+    "url": "https://remontconsoley.od.ua/",
+    "telephone": "+380993085572",
+    "email": "kostik72017600@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Миколаївська дорога 299",
+      "addressLocality": "Одеса",
+      "addressRegion": "Одеська область",
+      "addressCountry": "UA"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "46.4825",
+      "longitude": "30.7233"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "09:00",
+      "closes": "21:00"
+    },
+    "priceRange": "₴₴",
+    "description": "Професійна чистка ноутбуків і комп’ютерів, заміна термопасти, переустановка Windows, збірка та апгрейд ПК в Одесі. Прийом техніки вдома та Новою Поштою.",
+    "areaServed": {
+      "@type": "Country",
+      "name": "Україна"
+    },
+    "sameAs": [
+      "https://t.me/KonstantinPS4",
+      "https://www.instagram.com/remontconsoley.od.ua/"
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Ремонт ноутбуків та комп’ютерів",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "Ремонт ноутбуків та ПК Одеса"
+    },
+    "areaServed": "Одеса та вся Україна",
+    "description": "Чистка від пилу, заміна термопасти, переустановка Windows, збірка ПК, апгрейд (SSD, RAM, відеокарта)."
+  }
+  </script>
+
+  <style>
+    :root {
+      --green: #00ff88;
+      --green-dark: #00cc6a;
+      --bg: #0a0a0a;
+      --card: #141414;
+      --text: #e8e8e8;
+      --muted: #a0a0a0;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: var(--green);
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(10, 10, 10, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #222;
+      padding: 12px 0;
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--green);
+      letter-spacing: 0.5px;
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+    }
+
+    nav a {
+      color: var(--text);
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--green);
+    }
+
+    .socials {
+      display: flex;
+      gap: 12px;
+    }
+
+    .socials a {
+      width: 36px;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: #1a1a1a;
+      transition: background 0.2s;
+    }
+
+    .socials a:hover {
+      background: var(--green);
+      color: #000;
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+      padding: 120px 20px 80px;
+      overflow: hidden;
+
+      background-color: #0a0a0a;
+      background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.8)),
+        url('https://remontconsoley.od.ua/images/psn.webp');
+      background-size: cover;
+      background-position: center 30%;
+      background-repeat: no-repeat;
+      background-attachment: scroll;
+    }
+
+    @media (min-width: 992px) {
+      .hero {
+        background-position: center center;
+        background-attachment: fixed;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        background-position: center 25%;
+        min-height: 85vh;
+        min-height: 85dvh;
+        padding: 110px 16px 60px;
+      }
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 6vw, 3.8rem);
+      font-weight: 800;
+      color: var(--green);
+      margin-bottom: 12px;
+      text-shadow: 0 0 30px rgba(0, 255, 136, 0.3);
+    }
+
+    .hero .subtitle {
+      font-size: 1.4rem;
+      margin-bottom: 8px;
+      letter-spacing: 2px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      margin-bottom: 32px;
+      font-size: 1.1rem;
+    }
+
+    .btn {
+ dual-display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--green);
+      color: #000;
+      font-weight: 700;
+      padding: 14px 28px;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .btn:hover {
+      background: var(--green-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--green);
+      color: var(--green);
+    }
+
+    .btn-outline:hover {
+      background: var(--green);
+      color: #000;
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 0;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2rem;
+      color: var(--green);
+      margin-bottom: 48px;
+      font-weight: 700;
+    }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--card);
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid #222;
+      transition: transform 0.25s, border-color 0.25s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--green);
+    }
+
+    .service-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .service-card .content {
+      padding: 24px;
+    }
+
+    .service-card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 12px;
+      color: var(--green);
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* About */
+    .about-content {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .about-content p {
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+      color: var(--muted);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .feature {
+      background: var(--card);
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid #222;
+    }
+
+    .feature strong {
+      color: var(--green);
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 16px;
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid #222;
+      transition: transform 0.3s;
+    }
+
+    .gallery-grid img:hover {
+      transform: scale(1.03);
+    }
+
+    /* Contacts */
+    .contacts-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    @media (max-width: 768px) {
+      .contacts-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .contact-info {
+      background: var(--card);
+      padding: 32px;
+      border-radius: 16px;
+      border: 1px solid #222;
+    }
+
+    .contact-info p {
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .contact-info a {
+      color: var(--text);
+    }
+
+    .contact-info a:hover {
+      color: var(--green);
+    }
+
+    form {
+      background: var(--card);
+      padding: 32px;
+      border-radius: 16px;
+      border: 1px solid #222;
+    }
+
+    form label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    form input,
+    form textarea,
+    form select {
+      width: 100%;
+      padding: 12px 16px;
+      margin-bottom: 16px;
+      background: #1a1a1a;
+      border: 1px solid #333;
+      border-radius: 8px;
+      color: var(--text);
+      font-size: 1rem;
+    }
+
+    form input:focus,
+    form textarea:focus,
+    form select:focus {
+      outline: none;
+      border-color: var(--green);
+    }
+
+    form textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    /* Floating buttons */
+    .float-btns {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 999;
+    }
+
+    .float-btn {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+      transition: transform 0.2s;
+    }
+
+    .float-btn:hover {
+      transform: scale(1.05);
+    }
+
+    .float-tg {
+      background: #0088cc;
+      color: #fff;
+    }
+
+    .float-order {
+      background: var(--green);
+      color: #000;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      border-top: 1px solid #222;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    /* Mobile */
+    @media (max-width: 700px) {
+      nav {
+        display: none;
+      }
+      .hero {
+        padding-top: 100px;
+      }
+      .float-btns {
+        bottom: 16px;
+        right: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-inner">
+      <a href="/" class="logo">РЕМОНТ НОУТБУКІВ І ПК ОДЕСА</a>
+      <nav>
+        <a href="#services">Послуги</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#about">Про нас</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+      <div class="socials">
+        <a href="https://www.instagram.com/remontconsoley.od.ua/" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+        <a href="https://t.me/KonstantinPS4" target="_blank" rel="noopener" aria-label="Telegram">TG</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div>
+      <h1>Ремонт ноутбуків та ПК Одеса</h1>
+      <div class="subtitle">ЧИСТКА · ТЕРМОПАСТА · WINDOWS · АПГРЕЙД</div>
+      <p>Чистка від пилу, заміна термопасти, переустановка Windows, збірка та апгрейд · Прийом вдома та Новою Поштою</p>
+      <a href="#contacts" class="btn">Залишити заявку</a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <h2>Наші послуги</h2>
+      <div class="services-grid">
+
+        <article class="service-card">
+          <img src="https://remontconsoley.od.ua/images/ремонт_PS4.webp" alt="Чистка ноутбука від пилу в Одесі" width="360" height="480" loading="lazy">
+          <div class="content">
+            <h3>Чистка ноутбуків і ПК</h3>
+            <p>Повна чистка від пилу, заміна термопасти та термопрокладок. Зниження температури, усунення шуму кулера.</p>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img src="https://remontconsoley.od.ua/images/ремонт_приставок.webp" alt="Заміна термопасти ноутбук Одеса" width="360" height="480" loading="lazy">
+          <div class="content">
+            <h3>Заміна термопасти</h3>
+            <p>Якісна термопаста + термопрокладки. Актуальна послуга для ноутбуків, які сильно гріються і вимикаються.</p>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img src="https://remontconsoley.od.ua/images/remps5.webp" alt="Переустановка Windows Одеса" width="360" height="480" loading="lazy">
+          <div class="content">
+            <h3>Переустановка Windows</h3>
+            <p>Чиста установка Windows 10/11, драйвери, активація, базове налаштування. Без втрати даних (за можливості).</p>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img src="https://remontconsoley.od.ua/images/ремонт_Xbox_Series.webp" alt="Збірка комп’ютера Одеса" width="360" height="480" loading="lazy">
+          <div class="content">
+            <h3>Збірка ПК</h3>
+            <p>Збірка ігрового або робочого комп’ютера під ваші задачі. Підбір комплектуючих, збірка, тест, встановлення ОС.</p>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img src="https://remontconsoley.od.ua/images/Модернізація_PS5_(установка_SSD).webp" alt="Апгрейд ноутбука та ПК Одеса" width="360" height="480" loading="lazy">
+          <div class="content">
+            <h3>Апгрейд</h3>
+            <p>Встановлення SSD, збільшення оперативної пам’яті, заміна відеокарти, модернізація системи охолодження.</p>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img src="https://remontconsoley.od.ua/images/Ремонт_кулера_PlayStation.webp" alt="Діагностика та ремонт ноутбука" width="360" height="480" loading="lazy">
+          <div class="content">
+            <h3>Діагностика та ремонт</h3>
+            <p>Діагностика несправностей, заміна матриці, клавіатури, роз’ємів, відновлення після залиття.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <div class="container">
+      <h2>Галерея робіт</h2>
+      <div class="gallery-grid">
+        <img src="https://remontconsoley.od.ua/images/Ремонт_PS4_в_Одесі.webp" alt="Чистка ноутбука" width="355" height="355" loading="lazy">
+        <img src="https://remontconsoley.od.ua/images/ремонт_геймпадів.webp" alt="Заміна термопасти" width="355" height="355" loading="lazy">
+        <img src="https://remontconsoley.od.ua/images/ремонт_Xbox_Series.webp" alt="Апгрейд ПК" width="355" height="355" loading="lazy">
+        <img src="https://remontconsoley.od.ua/images/заміна_термопрокладок%20PS4.webp" alt="Термопрокладки" width="355" height="355" loading="lazy">
+        <img src="https://remontconsoley.od.ua/images/Перепрошивка_PS4.webp" alt="Встановлення Windows" width="735" height="200" loading="lazy">
+        <img src="https://remontconsoley.od.ua/images/Відновлення_консолі.webp" alt="Ремонт ноутбука" loading="lazy">
+        <img src="https://remontconsoley.od.ua/images/Ремонт_кулера_PlayStation.webp" alt="Чистка системи охолодження" loading="lazy">
+        <img src="https://remontconsoley.od.ua/images/Модернізація_PS5_(установка_SSD).webp" alt="Встановлення SSD" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <h2>Про нас</h2>
+      <div class="about-content">
+        <p>Я <strong>Костянтин</strong> — майстер із багаторічним досвідом ремонту та обслуговування ноутбуків і комп’ютерів, а також ігрових консолей.</p>
+        <p>Приймаю техніку до себе додому в Одесі або Новою Поштою по всій Україні.</p>
+
+        <div class="features">
+          <div class="feature">
+            <strong>Досвід</strong>
+            Чистка, термопаста, Windows, збірка та апгрейд
+          </div>
+          <div class="feature">
+            <strong>Зручність</strong>
+            Прийом техніки за адресою або поштою
+          </div>
+          <div class="feature">
+            <strong>Комплексний підхід</strong>
+            Від простої чистки до повної збірки ПК
+          </div>
+          <div class="feature">
+            <strong>Гарантія</strong>
+            Перевірені комплектуючі та відповідальний підхід
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacts + Form -->
+  <section id="contacts">
+    <div class="container">
+      <h2>Зв’яжіться з нами</h2>
+      <div class="contacts-grid">
+        <div class="contact-info">
+          <p><strong>Телефон:</strong> <a href="tel:+380993085572">+38 099 308 55 72</a></p>
+          <p><strong>Email:</strong> <a href="mailto:kostik72017600@gmail.com">kostik72017600@gmail.com</a></p>
+          <p><strong>Адреса:</strong> <a href="https://maps.app.goo.gl/Pncf6Xdgn7Uu4iuRA" target="_blank" rel="noopener">Одеса, Миколаївська дорога 299 (Лузанівка)</a></p>
+          <p><strong>Telegram:</strong> <a href="https://t.me/PS4obslugabot" target="_blank" rel="noopener">@PS4obslugabot</a></p>
+          <p style="margin-top: 24px;">
+            <a href="https://maps.app.goo.gl/Pncf6Xdgn7Uu4iuRA" target="_blank" rel="noopener" class="btn btn-outline">Показати на карті</a>
+          </p>
+        </div>
+
+        <form action="https://formspree.io/f/mkgokqav" method="POST">
+          <label for="phone">Ваш телефон *</label>
+          <input type="tel" id="phone" name="telephone" required placeholder="+380...">
+
+          <label for="device">Модель ноутбука / ПК</label>
+          <input type="text" id="device" name="device" placeholder="ASUS, Lenovo, HP, свій збір...">
+
+          <label for="message">Опишіть проблему або потрібну послугу</label>
+          <textarea id="message" name="message" placeholder="Чистка, термопаста, Windows, апгрейд..."></textarea>
+
+          <button type="submit" class="btn" style="width: 100%; justify-content: center;">Надіслати заявку</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating buttons -->
+  <div class="float-btns">
+    <a href="https://t.me/PS4obslugabot" class="float-btn float-tg" target="_blank" rel="noopener">
+      Чат в Telegram
+    </a>
+    <a href="#contacts" class="float-btn float-order">
+      Залишити заявку
+    </a>
+  </div>
+
+  <footer>
+    <div class="container">
+      © 2025 Одеса · Ремонт ноутбуків, ПК та ігрових консолей<br>
+      <small>Костянтин · Миколаївська дорога 299</small>
+    </div>
+  </footer>
+
+</body>
+</html>
