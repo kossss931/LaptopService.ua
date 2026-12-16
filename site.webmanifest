@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "Ремонт ноутбуків та ПК — Одеса",
+  "short_name": "LaptopService",
+  "description": "Чистка ноутбуків і ПК, заміна термопасти, Windows, апгрейд та ремонт в Одесі.",
+  "lang": "uk",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#091326",
+  "theme_color": "#091326",
+  "icons": [
+    {
+      "src": "./icons/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

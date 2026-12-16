@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kossss931.github.io/LaptopService.ua/sitemap.xml
